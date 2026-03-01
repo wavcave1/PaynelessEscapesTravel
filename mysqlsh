@@ -1,0 +1,10 @@
+\connect
+
+\sql
+> mysqlsh
+
+
+
+> mysqlshnpm i mysql2 dotenv
+npm i mysql2 dotenv
+
